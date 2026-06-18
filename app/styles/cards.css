@@ -1,0 +1,47 @@
+.ui-card {
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.ui-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.ui-glass-card {
+  background: rgba(7, 24, 33, 0.74);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: var(--radius-lg);
+  padding: 30px;
+  backdrop-filter: blur(18px);
+  box-shadow: var(--shadow-lg);
+}
+
+.ui-stat-card {
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 30px;
+  box-shadow: var(--shadow-sm);
+  display: grid;
+  gap: 8px;
+}
+
+.ui-stat-card strong {
+  color: var(--color-primary);
+  font-size: 38px;
+  line-height: 1;
+}
+
+.ui-stat-card span {
+  color: var(--color-primary);
+  font-weight: 800;
+}
+
+.ui-stat-card p {
+  font-size: 15px;
+}

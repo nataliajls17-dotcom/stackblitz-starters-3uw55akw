@@ -1,0 +1,59 @@
+/* ============================
+   TYPOGRAPHY
+============================ */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+    margin:0;
+    font-weight:800;
+    color:var(--color-primary);
+}
+
+h1{
+    font-size:clamp(48px,6vw,74px);
+    line-height:.95;
+    letter-spacing:-.05em;
+}
+
+h2{
+    font-size:clamp(34px,4vw,54px);
+    line-height:1.05;
+    letter-spacing:-.04em;
+}
+
+h3{
+    font-size:24px;
+}
+
+h4{
+    font-size:20px;
+}
+
+p{
+    margin:0;
+    color:var(--color-muted);
+    line-height:1.8;
+    font-size:18px;
+}
+
+small{
+    color:var(--color-muted);
+}
+
+.section-title{
+
+    max-width:760px;
+    margin-bottom:60px;
+
+}
+
+.section-title h2{
+
+    margin-top:18px;
+    margin-bottom:20px;
+
+}

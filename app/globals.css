@@ -1,0 +1,60 @@
+@import "./styles/variables.css";
+@import "./styles/typography.css";
+@import "./styles/animations.css";
+@import "./styles/buttons.css";
+@import "./styles/badges.css";
+@import "./styles/cards.css";
+@import "./styles/forms.css";
+@import "./styles/timeline.css";
+@import "./styles/layout.css";
+@import "./styles/dashboard.css";
+@import "./styles/home.css";
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+.container {
+  max-width: 1180px;
+  margin: auto;
+}
+
+.section-tag {
+  display: inline-block;
+  background: #fff3e8;
+  color: #f97316;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.section-description {
+  max-width: 780px;
+  color: #64748b;
+  font-size: 20px;
+  line-height: 1.7;
+}

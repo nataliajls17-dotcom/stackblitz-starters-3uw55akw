@@ -1,0 +1,15 @@
+.ui-input-group {
+  display: grid;
+  gap: 8px;
+  color: var(--color-primary);
+  font-weight: 800;
+}
+
+.ui-input-group input {
+  width: 100%;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  font-size: 16px;
+  background: white;
+}

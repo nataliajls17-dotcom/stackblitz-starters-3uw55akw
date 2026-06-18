@@ -1,0 +1,28 @@
+.ui-progress-item {
+  display: grid;
+  gap: 8px;
+}
+
+.ui-progress-info {
+  display: flex;
+  justify-content: space-between;
+  color: #e5e7eb;
+  font-size: 14px;
+}
+
+.ui-progress-info strong {
+  color: #fed7aa;
+}
+
+.ui-progress-track {
+  height: 10px;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.ui-progress-track div {
+  height: 100%;
+  background: linear-gradient(90deg, #f97316, #fed7aa);
+  border-radius: 999px;
+}
